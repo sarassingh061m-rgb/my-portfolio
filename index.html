@@ -1,0 +1,175 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="My personal portfolio website">
+    <title>My Portfolio | Web Developer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="#" class="logo">MyPortfolio.</a>
+
+            <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+
+                <h1>Hi, I'm <span>Your Name</span></h1>
+
+                <h2>BCA Student | Aspiring Web Developer</h2>
+
+                <p>
+                    I am learning web development and building
+                    creative websites using HTML, CSS and JavaScript.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn">View My Work</a>
+                    <a href="#contact" class="btn btn-outline">Contact Me</a>
+                </div>
+            </div>
+
+            <div class="hero-card">
+                <div class="profile-circle">👨‍💻</div>
+                <h2>Web Developer</h2>
+                <p>Learning • Creating • Growing</p>
+            </div>
+        </section>
+
+        <section class="section" id="about">
+            <p class="section-tag">GET TO KNOW ME</p>
+            <h2 class="section-title">About Me</h2>
+
+            <div class="about-content">
+                <div>
+                    <h3>Hello! I'm a BCA Student.</h3>
+                    <p>
+                        I am pursuing Bachelor of Computer Applications.
+                        I have an interest in programming, technology
+                        and website development.
+                    </p>
+                    <p>
+                        My goal is to improve my coding skills,
+                        learn new technologies and create useful
+                        real-world projects.
+                    </p>
+                </div>
+
+                <div class="info-box">
+                    <p><strong>Education:</strong> BCA</p>
+                    <p><strong>Field:</strong> Web Development</p>
+                    <p><strong>Location:</strong> India</p>
+                    <p><strong>Status:</strong> Learning</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="skills">
+            <p class="section-tag">WHAT I AM LEARNING</p>
+            <h2 class="section-title">My Skills</h2>
+
+            <div class="skills-grid">
+                <div class="skill-card">🌐 <h3>HTML</h3>
+                    <p>Web Structure</p>
+                </div>
+
+                <div class="skill-card">🎨 <h3>CSS</h3>
+                    <p>Web Designing</p>
+                </div>
+
+                <div class="skill-card">⚡ <h3>JavaScript</h3>
+                    <p>Web Functionality</p>
+                </div>
+
+                <div class="skill-card">💻 <h3>C Language</h3>
+                    <p>Programming Basics</p>
+                </div>
+
+                <div class="skill-card">🚀 <h3>C++</h3>
+                    <p>Object Oriented Programming</p>
+                </div>
+
+                <div class="skill-card">🛠️ <h3>VS Code</h3>
+                    <p>Code Editor</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="projects">
+            <p class="section-tag">MY RECENT WORK</p>
+            <h2 class="section-title">My Projects</h2>
+
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-icon">🌐</div>
+                    <h3>Personal Portfolio</h3>
+                    <p>A responsive website to introduce myself.</p>
+                    <span>HTML • CSS • JavaScript</span>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-icon">🧮</div>
+                    <h3>Calculator</h3>
+                    <p>A simple calculator using JavaScript.</p>
+                    <span>HTML • CSS • JavaScript</span>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-icon">📅</div>
+                    <h3>Digital Calendar</h3>
+                    <p>A simple calendar design project.</p>
+                    <span>HTML • CSS</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="education">
+            <p class="section-tag">MY LEARNING JOURNEY</p>
+            <h2 class="section-title">Education</h2>
+
+            <div class="education-card">
+                <h3>Bachelor of Computer Applications (BCA)</h3>
+                <p>Currently Pursuing | 3rd Semester</p>
+                <p>Learning computer science and programming.</p>
+            </div>
+        </section>
+
+        <section class="section contact-section" id="contact">
+            <p class="section-tag">LET'S CONNECT</p>
+            <h2 class="section-title">Contact Me</h2>
+
+            <p>Have a project idea or want to connect?</p>
+
+            <a href="mailto:your-email@example.com" class="btn">
+                Send Me an Email
+            </a>
+        </section>
+    </main>
+
+    <footer>
+        <p>© <span id="year"></span> Your Name. All Rights Reserved.</p>
+        <p>Designed with ❤️ using HTML, CSS & JavaScript</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
